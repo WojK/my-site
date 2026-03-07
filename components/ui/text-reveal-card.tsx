@@ -129,6 +129,7 @@ const Stars = () => {
     <div className="absolute inset-0">
       {[...Array(80)].map((_, i) => (
         <motion.span
+          suppressHydrationWarning
           key={`star-${i}`}
           animate={{
             top: `calc(${random() * 100}% + ${randomMove()}px)`,
