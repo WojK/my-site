@@ -1,10 +1,11 @@
 import ContactForm from "@/components/contactForm";
+import { CardBody, CardContainer, CardItem } from "@/components/ui/3d-card";
+import { AnimatedTooltip } from "@/components/ui/animated-tooltip";
 import { AsciiArt } from "@/components/ui/ascii-art";
 import { BackgroundGradient } from "@/components/ui/background-gradient";
 import { CanvasText } from "@/components/ui/canvas-text";
 import { FlipWords } from "@/components/ui/flip-words";
 import { HeroHighlight } from "@/components/ui/hero-highlight";
-import { Keyboard } from "@/components/ui/keyboard";
 import { NoiseBackground } from "@/components/ui/noise-background";
 import { PointerHighlight } from "@/components/ui/pointer-highlight";
 import { SparklesCore } from "@/components/ui/sparkles";
@@ -16,6 +17,39 @@ const words = [
   { text: "Hi," },
   { text: "I'm" },
   { text: "Wojtek.", className: "text-blue-500 dark:text-blue-500" },
+];
+
+const people = [
+  {
+    id: 1,
+    name: "Marcin Bis",
+    image: "/Marcin.jpeg",
+    link: "https://www.linkedin.com/in/marcin-bis-b62a22a3/",
+  },
+  {
+    id: 2,
+    name: "Jakub Szczygielski",
+    image: "/jakub.jpeg",
+    link: "https://www.linkedin.com/in/jakub-szczygielski-420a4b260/",
+  },
+  {
+    id: 3,
+    name: "Michał Żdanuk",
+    image: "/Michal.jpeg",
+    link: "https://github.com/MichalZdanuk",
+  },
+  {
+    id: 4,
+    name: "Filip Leszek",
+    image: "/Filip.jpeg",
+    link: "https://www.linkedin.com/in/filip-leszek-8129ab235/",
+  },
+  {
+    id: 5,
+    name: "Rafał Sulowski",
+    image: "/Rafal.jpeg",
+    link: "https://www.linkedin.com/in/rafal-sulowski/",
+  },
 ];
 
 export default function Home() {
@@ -177,7 +211,82 @@ export default function Home() {
         </div>
       </div>
 
+      <h2 className="mb-8 text-3xl sm:text-4xl font-bold text-white relative text-center mt-16">
+        Last Project
+        <span className="absolute -bottom-2 left-1/2 -translate-1/2  h-0.75 w-[98%] bg-gradient-to-r from-blue-200 via-blue-500 to-blue-900 rounded-full"></span>
+      </h2>
+
+      <CardContainer className="inter-var px-4">
+        <CardBody className="relative group/card  hover:shadow-2xl hover:shadow-emerald-500/[0.1] bg-black border-white/[0.2] w-auto sm:w-[30rem] h-auto rounded-xl p-6 border  ">
+          <CardItem translateZ="50" className="text-xl font-bold text-white">
+            <a href="https://www.kompozytidrewno.pl/" target="_blank">
+              kompozytidrewno.pl
+            </a>
+          </CardItem>
+          <CardItem
+            as="p"
+            translateZ="60"
+            className="text-sm max-w-sm mt-2 text-neutral-300"
+          >
+            Business website built to showcase products, services, and company
+            information.
+          </CardItem>
+          <CardItem translateZ="100" className="w-full mt-4">
+            <img
+              src="kompozytidrewno.jpeg"
+              height="800"
+              width="800"
+              className="w-full object-cover rounded-xl group-hover/card:shadow-xl"
+              alt="thumbnail"
+            />
+          </CardItem>
+          <CardItem
+            translateZ="40"
+            className="flex flex-wrap gap-2 mt-4 items-center"
+          >
+            <BackgroundGradient
+              containerClassName="p-[2px]"
+              className="rounded-full bg-black p-1 w-12 aspect-square flex items-center justify-center"
+            >
+              <img src="/Nextjs.webp" />
+            </BackgroundGradient>
+            <BackgroundGradient
+              containerClassName="p-[2px]"
+              className="rounded-full bg-black p-1 w-12 aspect-square flex items-center justify-center"
+            >
+              <img src="/TailwindCSS.png" />
+            </BackgroundGradient>
+          </CardItem>
+        </CardBody>
+      </CardContainer>
+
+      <h2 className="mb-8 text-3xl sm:text-4xl font-bold text-white relative text-center mt-16">
+        Great Developers I've Collaborate With
+        <span className="absolute -bottom-2 left-1/2 -translate-1/2  h-0.75 w-[98%] bg-gradient-to-r from-blue-200 via-blue-500 to-blue-900 rounded-full"></span>
+      </h2>
+      <div className="flex flex-row items-center justify-center w-full">
+        <AnimatedTooltip items={people} />
+      </div>
+
       <ContactForm />
+      <div className="w-[14rem] md:w-[44rem] h-40 relative">
+        <div className="absolute left-1/2 -translate-x-1/2 top-0 bg-gradient-to-r from-transparent via-indigo-500 to-transparent h-[2px] w-3/4 blur-sm" />
+        <div className="absolute left-1/2 -translate-x-1/2 top-0 bg-gradient-to-r from-transparent via-indigo-500 to-transparent h-px w-3/4" />
+
+        <div className="absolute left-1/2 -translate-x-1/2 top-0 bg-gradient-to-r from-transparent via-sky-500 to-transparent h-[5px] w-1/4 blur-sm" />
+        <div className="absolute left-1/2 -translate-x-1/2 top-0 bg-gradient-to-r from-transparent via-sky-500 to-transparent h-px w-1/4" />
+
+        <SparklesCore
+          background="transparent"
+          minSize={0.4}
+          maxSize={1}
+          particleDensity={1200}
+          className="w-full h-full"
+          particleColor="#FFFFFF"
+        />
+
+        <div className="absolute inset-0 w-full h-full bg-black [mask-image:radial-gradient(350px_200px_at_top,transparent_20%,white)]"></div>
+      </div>
     </div>
   );
 }
