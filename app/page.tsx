@@ -261,7 +261,7 @@ export default function Home() {
       </CardContainer>
 
       <h2 className="mb-8 text-3xl sm:text-4xl font-bold text-white relative text-center mt-16">
-        Great Developers I've Collaborate With
+        Great Developers I've Collaborated With
         <span className="absolute -bottom-2 left-1/2 -translate-1/2  h-0.75 w-[98%] bg-gradient-to-r from-blue-200 via-blue-500 to-blue-900 rounded-full"></span>
       </h2>
       <div className="flex flex-row items-center justify-center w-full">
