@@ -1,9 +1,13 @@
+import ContactForm from "@/components/contactForm";
 import { AsciiArt } from "@/components/ui/ascii-art";
 import { BackgroundGradient } from "@/components/ui/background-gradient";
 import { CanvasText } from "@/components/ui/canvas-text";
 import { FlipWords } from "@/components/ui/flip-words";
 import { HeroHighlight } from "@/components/ui/hero-highlight";
+import { Keyboard } from "@/components/ui/keyboard";
+import { NoiseBackground } from "@/components/ui/noise-background";
 import { PointerHighlight } from "@/components/ui/pointer-highlight";
+import { SparklesCore } from "@/components/ui/sparkles";
 import { TextRevealCard } from "@/components/ui/text-reveal-card";
 import { TypewriterEffectSmooth } from "@/components/ui/typewriter-effect";
 import Image from "next/image";
@@ -55,7 +59,7 @@ export default function Home() {
           />
         </div>
       </HeroHighlight>
-      <div className="text-md md:text-3xl flex flex-col items-center mt-10">
+      <div className="text-md md:text-3xl flex flex-col items-center mt-16">
         <div>
           Let's turn ideas into
           <FlipWords words={["impactful", "meaningful", "successful"]} />
@@ -67,16 +71,16 @@ export default function Home() {
           solutions.
         </div>
       </div>
-      <div className="w-full h-60 items-center justify-center hidden md:flex">
+      <div className="w-full h-60 items-center mt-16 justify-center hidden md:flex">
         <TextRevealCard
           text="You know the business"
           revealText="I know the technology"
         />
       </div>
-      <div className="mt-20 flex flex-col gap-x-4 flex-wrap justify-center items-center gap-y-2 px-4">
+      <div className="mt-16 flex flex-col gap-x-4 flex-wrap justify-center items-center gap-y-2 px-4">
         <h2 className="mb-6 text-3xl sm:text-4xl font-bold text-white relative text-center">
           Technologies I Enjoy Working With
-          <span className="absolute -bottom-2 left-1/2 -translate-1/2  h-0.75 w-[98%] bg-linear-to-r from-indigo-500 via-purple-500 to-pink-500 rounded-full"></span>
+          <span className="absolute -bottom-2 left-1/2 -translate-1/2  h-0.75 w-[98%] bg-gradient-to-r from-blue-200 via-blue-500 to-blue-900 rounded-full"></span>
         </h2>
         <div className="flex flex-row  gap-x-4 flex-wrap justify-center items-center gap-y-2">
           <BackgroundGradient className="rounded-full bg-black p-4 w-20 aspect-square flex items-center justify-center">
@@ -105,9 +109,9 @@ export default function Home() {
           </BackgroundGradient>
         </div>
       </div>
-      <h2 className="mb-8 text-3xl sm:text-4xl font-bold text-white relative text-center mt-24">
+      <h2 className="mb-8 text-3xl sm:text-4xl font-bold text-white relative text-center mt-16">
         Education
-        <span className="absolute -bottom-2 left-1/2 -translate-1/2  h-0.75 w-[98%] bg-linear-to-r from-indigo-500 via-purple-500 to-pink-500 rounded-full"></span>
+        <span className="absolute -bottom-2 left-1/2 -translate-1/2  h-0.75 w-[98%] bg-gradient-to-r from-blue-200 via-blue-500 to-blue-900 rounded-full"></span>
       </h2>
 
       <div className="max-w-4xl mx-auto flex flex-col gap-4 px-4">
@@ -172,6 +176,8 @@ export default function Home() {
           </div>
         </div>
       </div>
+
+      <ContactForm />
     </div>
   );
 }
