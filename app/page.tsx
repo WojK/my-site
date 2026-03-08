@@ -29,7 +29,7 @@ const people = [
   {
     id: 2,
     name: "Jakub Szczygielski",
-    image: "/jakub.jpeg",
+    image: "/Jakub.jpeg",
     link: "https://www.linkedin.com/in/jakub-szczygielski-420a4b260/",
   },
   {
